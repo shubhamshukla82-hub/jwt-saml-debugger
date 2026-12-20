@@ -1,0 +1,12 @@
+{
+  "name": "jwt-saml-debugger",
+  "version": "1.0.0",
+  "description": "Paste a JWT or SAML response and see what's inside and why a login fails. Runs entirely in the browser.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}
