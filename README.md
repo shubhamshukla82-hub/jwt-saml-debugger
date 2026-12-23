@@ -1,5 +1,7 @@
 # JWT & SAML Debugger
 
+**Try it live: https://jwt-saml-debugger.amplify.app**
+
 Paste a JWT or a SAML response and see what is inside it, whether it is still valid, and the most likely reason a login is failing.
 
 Everything runs in the browser. There is no server and no analytics, and the page's Content Security Policy sets `connect-src 'none'`, so the page cannot send what you paste anywhere.
